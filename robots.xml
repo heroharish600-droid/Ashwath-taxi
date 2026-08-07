@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap Location
+Sitemap: https://ashwath-drop-taxi.vercel.app/sitemap.xml
